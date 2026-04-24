@@ -1,0 +1,18 @@
+## Notes: `face_recognition` requires dlib and system build tools (CMake, boost, Visual C++ on Windows).
+## On Windows: install Visual Studio Build Tools and CMake, then `pip install dlib face_recognition`.
+## On Debian/Ubuntu: `sudo apt-get install build-essential cmake libopenblas-dev liblapack-dev libx11-dev libgtk-3-dev`
+
+fastapi
+uvicorn[standard]
+face_recognition
+opencv-python-headless
+numpy
+pymongo
+python-dotenv
+httpx
+pillow
+pydantic
+aiohttp
+pydantic-settings
+aiofiles
+python-multipart
